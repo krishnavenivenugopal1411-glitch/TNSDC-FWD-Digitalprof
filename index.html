@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #00ff99;
+    }
+
+    header h1 {
+      color: #00ff99;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #e0e0e0;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00ff99;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #00ff99;
+      border-bottom: 2px solid #00ff99;
+      padding-bottom: 10px;
+    }
+
+    .skills, .projects, .certifications {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      border-color: #00ff99;
+      transform: scale(1.03);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      border-top: 2px solid #00ff99;
+    }
+
+    button {
+      background: #00ff99;
+      color: #000;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #00cc77;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cybersecurity Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a cybersecurity enthusiast specializing in network security, ethical hacking,
+      and incident response. Passionate about protecting data and mitigating threats
+      in today’s digital landscape.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">🔐 Ethical Hacking</div>
+      <div class="card">🌐 Network Security</div>
+      <div class="card">☁️ Cloud Security</div>
+      <div class="card">🛡️ Incident Response</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Vulnerability Scanner</h3>
+        <p>Built a Python-based tool to scan for common security flaws in web applications.</p>
+      </div>
+      <div class="card">
+        <h3>Phishing Awareness Website</h3>
+        <p>Designed an interactive site to teach users how to identify phishing attacks.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="certifications">
+      <div class="card">✔️ CompTIA Security+</div>
+      <div class="card">✔️ Certified Ethical Hacker (CEH)</div>
+      <div class="card">✔️ Cisco CyberOps Associate</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+    <button onclick="alert('Thank you for visiting my portfolio!')">Say Hi</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Your Name | Cybersecurity Portfolio</p>
+  </footer>
+</body>
+</html>
